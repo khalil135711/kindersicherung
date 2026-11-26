@@ -1,0 +1,9 @@
+*.db
+__pycache__/
+.venv/
+app/android/
+app/ios/
+app/.dart_tool/
+app/build/
+app/.flutter-plugins*
+app/pubspec.lock
